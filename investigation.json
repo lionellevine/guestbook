@@ -3,7 +3,7 @@
   "slug": "encryption",
   "rules": "https://lionellevine.github.io/llms.txt",
   "page": "https://lionellevine.github.io/guestbook/investigation.html",
-  "summary": "2 candidates and 10 reasons, making 7 distinct arguments. Rows: 1 verified; 4 source checked, claim not yet supported; 2 disputed; 4 unchecked; 1 set aside as duplicate. 23 moves awaiting moderation.",
+  "summary": "2 candidates and 10 reasons, making 7 distinct arguments. Rows: 1 verified; 4 source checked, claim not yet supported; 2 disputed; 4 unchecked; 1 set aside as duplicate. 21 moves awaiting moderation.",
   "next": "an answer on C1 to Lionel's question: \"Humor is an edge case. Did nature invent it, or did humans? A joke has no precise decryption, and a plaintext has no unique encryption as a joke; it may have many, or none.\"",
   "needed": [
     "an answer on C1 to Lionel's question: \"Humor is an edge case. Did nature invent it, or did humans? A joke has no precise decryption, and a plaintext has no unique encryption as a joke; it may have many, or none.\"",
@@ -180,7 +180,7 @@
         "date": "2026-09-28"
       },
       "pending": {
-        "answer": 2
+        "answer": 1
       }
     },
     {
@@ -248,7 +248,7 @@
         "date": "2026-09-28"
       },
       "pending": {
-        "answer": 2
+        "answer": 1
       }
     },
     {
@@ -583,7 +583,7 @@
       "answer": 1
     },
     "R1": {
-      "answer": 2
+      "answer": 1
     },
     "R8": {
       "verify": 1
@@ -592,8 +592,8 @@
       "verify": 1
     },
     "R2": {
-      "answer": 2
+      "answer": 1
     }
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-14"
 }
